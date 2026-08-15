@@ -34,6 +34,7 @@ If you're not on this list, it doesn't mean I don't love you. It means that I do
 | @irohsint@0sint.social | Telepathy | Digital investigator researching and countering extremism, hate speech and disinformation. Senior Digital Methods Manager at the Institute for Strategic Dialogue. Creator of Telepathy and admin of 0sint.social. | https://twitter.com/JordanWildon | https://github.com/jordanwildon | 
 | @pruvisto@graz.social | Deberdify | Computer Science postdoc. Likes climbing and speaking Esperanto. Gets paid to explain mathematical proofs to computers. | https://twitter.com/pruvisto |  | 
 | @commanderroot@mastodon.social | Twitch tools  | Building software solutions | https://twitter.com/CommanderRoot | https://github.com/CommanderRoot | 
+| **Twitter** | Xquik | [github.com/Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) | Independent X (Twitter) data API for search, follower export, monitors, and MCP. | Independent API; not affiliated with X Corp |
 
 
 ## OSINT bloggers
@@ -59,7 +60,7 @@ If you're not on this list, it doesn't mean I don't love you. It means that I do
 | @fiete@mastodon.social |  | Journalist, Wiss. Mitarbeiter Verifikation Faktencheck OSINT Netz Medien Social | https://twitter.com/fiete_stegers |  | 
 | @ActoTiger@infosec.exchange |  | Offensive Security "enthusiast" #OSCP | https://twitter.com/Tiger_Baldwin | https://github.com/AcroTiger  | 
 | @jomo@mstdn.io | https://jomo.tv/ | Privacy, Infosec, OSINT, OPSEC, OSM, CTF, Shitposts, Echter Hacker. Hier schreibt das Team; persönliche Posts werden mit /s unterzeichnet. | https://twitter.com/0xjomo | https://github.com/jomo |
-| @myosinttraining@infosec.exchange  |  myosint.training | Official Twitter account for the http://myosint.training site. Your home for online #OSINT learning. | https://twitter.com/myosinttrainer | |
+| @myosinttraining@infosec.exchange  |  myosint.training | Official Twitter account for the https://myosint.training site. Your home for online #OSINT learning. | https://twitter.com/myosinttrainer | |
 | @osint_cyn@infosec.exchange  |  | OSINT, Python, Data, InfoSec, Cyber, Attribution. Doing stuff with things | https://twitter.com/CynOsint | |
 
 
